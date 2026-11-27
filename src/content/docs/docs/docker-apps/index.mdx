@@ -1,0 +1,40 @@
+---
+title: "Docker Menu"
+description: "Docker-based apps and services integrated into Batocera’s UI."
+sidebar:
+  order: 0
+  label: Overview
+---
+
+import { CardGrid, LinkCard } from "@astrojs/starlight/components";
+
+This section features a curated collection of Docker-based apps and systems available through the Batocera Unofficial Add-Ons system. These containers provide web UIs, desktop environments, media servers, and automation tools—all running seamlessly on Batocera.
+
+## 🏠 Home Server Platforms
+
+<CardGrid>
+	<LinkCard title="🏡 CasaOS" href="/docs/docker-apps/casaos/" description="Lightweight home server UI with an app store and user-friendly management tools." />
+	<LinkCard title="🔐 UmbrelOS" href="/docs/docker-apps/umbrelos/" description="Personal server platform with privacy-focused apps and self-hosted services." />
+</CardGrid>
+
+## 🖥️ Webtop Environments
+
+<CardGrid>
+	<LinkCard title="🎨 Arch KDE (Webtop)" href="/docs/docker-apps/archkde/" description="Arch Linux with a full KDE Plasma desktop accessible directly via your web browser." />
+	<LinkCard title="🟩 Ubuntu MATE (Webtop)" href="/docs/docker-apps/ubuntumate/" description="Complete Ubuntu MATE desktop session delivered to your browser." />
+	<LinkCard title="🪶 Alpine XFCE (Webtop)" href="/docs/docker-apps/alpinexfce/" description="Lightweight Alpine Linux XFCE desktop environment designed for speed and simplicity." />
+</CardGrid>
+
+## 🎬 Media Servers
+
+<CardGrid>
+	<LinkCard title="🍿 Jellyfin" href="/docs/docker-apps/jellyfin/" description="Free and open-source media server with rich features and active development." />
+	<LinkCard title="📺 Emby" href="/docs/docker-apps/emby/" description="Personal media server with DLNA, transcoding, remote access, and library sync." />
+</CardGrid>
+
+## 📡 Media Automation (Arr)
+
+<CardGrid>
+	<LinkCard title="📦 Arr-In-One" href="/docs/docker-apps/arrinone/" description="Bundle of Radarr, Sonarr, Lidarr, Readarr, and Prowlarr in a unified container." />
+	<LinkCard title="⬇️ Arr-In-One Downloaders" href="/docs/docker-apps/arrdownloaders/" description="Includes qBittorrent, SabNZBd, NZBGet and more for automated media downloading." />
+</CardGrid>

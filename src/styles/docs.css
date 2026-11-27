@@ -1,0 +1,194 @@
+@font-face {
+	font-family: "Atkinson";
+	src: url("/fonts/atkinson-regular.woff") format("woff");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: "Atkinson";
+	src: url("/fonts/atkinson-bold.woff") format("woff");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* BUA blue, from the old wiki theme (#25a9ff) */
+:root {
+	--sl-sidebar-width: 15rem;
+	--sl-content-width: 68rem;
+	--sl-font: "Atkinson", ui-sans-serif, system-ui, sans-serif;
+	--bua-accent: #25a9ff;
+	--bua-gradient: linear-gradient(90deg, #25a9ff 0%, #6fd0ff 100%);
+}
+
+:root[data-theme="dark"] {
+	--sl-color-accent-low: #06263d;
+	--sl-color-accent: #25a9ff;
+	--sl-color-accent-high: #bfe6ff;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #e5eef5;
+	--sl-color-gray-2: #c4ced8;
+	--sl-color-gray-3: #93a1b0;
+	--sl-color-gray-4: #64717f;
+	--sl-color-gray-5: #1f2a36;
+	--sl-color-gray-6: #0f1720;
+	--sl-color-black: #03060a;
+	--sl-color-bg-nav: rgba(3, 6, 10, 0.82);
+	--sl-color-bg-sidebar: #070c12;
+	--sl-color-hairline: rgba(196, 206, 216, 0.12);
+	--sl-color-hairline-light: rgba(196, 206, 216, 0.18);
+}
+
+:root[data-theme="dark"] body {
+	background:
+		radial-gradient(circle at 15% 0%, rgba(37, 169, 255, 0.16), transparent 30rem),
+		radial-gradient(circle at 85% 4%, rgba(37, 120, 255, 0.12), transparent 32rem),
+		linear-gradient(180deg, #03060a 0%, #070c12 50%, #03060a 100%) fixed;
+}
+
+:root[data-theme="dark"] header.header {
+	backdrop-filter: blur(14px);
+	border-bottom: 1px solid rgba(37, 169, 255, 0.35);
+}
+
+/* Search: a visible bar, not just an icon */
+:root[data-theme="dark"] site-search button[data-open-modal] {
+	background: rgba(15, 23, 32, 0.85);
+	border: 1px solid rgba(37, 169, 255, 0.45);
+	border-radius: 10px;
+	color: var(--sl-color-gray-2);
+	transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+:root[data-theme="dark"] site-search button[data-open-modal]:hover {
+	border-color: var(--sl-color-accent);
+	box-shadow: 0 0 0 3px rgba(37, 169, 255, 0.18);
+	color: var(--sl-color-white);
+}
+
+:root[data-theme="dark"] site-search kbd {
+	background: rgba(37, 169, 255, 0.2);
+	color: var(--sl-color-gray-1);
+}
+
+:root[data-theme="dark"] site-search dialog {
+	background: #070c12;
+	border: 1px solid rgba(37, 169, 255, 0.45);
+	border-radius: 14px;
+}
+
+:root[data-theme="dark"] .content-panel h1#_top {
+	background: var(--bua-gradient);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+
+/* Section headings as bars, like the old wiki */
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+	overflow: hidden;
+	margin-top: 2.2rem;
+	padding: 0.35rem 0.9rem;
+	background: linear-gradient(90deg, rgba(37, 169, 255, 0.4), rgba(37, 169, 255, 0.12) 55%, rgba(37, 169, 255, 0) 100%);
+	border-left: 4px solid var(--bua-accent);
+	border-radius: 6px;
+}
+
+.sl-markdown-content .sl-heading-wrapper.level-h2 h2 {
+	font-size: var(--sl-text-xl);
+	color: #fff;
+	letter-spacing: 0.02em;
+}
+
+.sl-markdown-content .sl-heading-wrapper.level-h3 {
+	padding: 0.5rem 0.85rem;
+	background: rgba(37, 169, 255, 0.07);
+	border: 1px solid rgba(37, 169, 255, 0.2);
+	border-radius: 10px;
+}
+
+.sl-markdown-content .sl-heading-wrapper.level-h3 h3 {
+	font-size: var(--sl-text-lg);
+}
+
+.sl-markdown-content img {
+	max-width: 100%;
+	height: auto;
+	border-radius: 8px;
+}
+
+.sl-markdown-content iframe {
+	max-width: 100%;
+	aspect-ratio: 16 / 9;
+	height: auto;
+}
+
+/* Tables: rounded, and scroll sideways on phones */
+.sl-markdown-content table {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	border: 1px solid var(--sl-color-hairline);
+	border-radius: 12px;
+	overflow-x: auto;
+	scrollbar-color: rgba(37, 169, 255, 0.5) transparent;
+	scrollbar-width: thin;
+}
+
+.sl-markdown-content table th {
+	background: rgba(37, 169, 255, 0.12);
+	text-align: left;
+	white-space: nowrap;
+}
+
+.sl-markdown-content table th,
+.sl-markdown-content table td {
+	border: none;
+	border-bottom: 1px solid var(--sl-color-hairline);
+	padding: 0.55rem 0.9rem;
+}
+
+.sl-markdown-content table tr:last-child td {
+	border-bottom: none;
+}
+
+@media (min-width: 50rem) {
+	.sl-markdown-content table {
+		display: table;
+		overflow: hidden;
+	}
+}
+
+.sl-markdown-content :not(pre) > code {
+	background: rgba(37, 169, 255, 0.1);
+	border: 1px solid rgba(37, 169, 255, 0.2);
+	border-radius: 6px;
+}
+
+.sl-link-card {
+	border-radius: 14px;
+	background: rgba(15, 23, 32, 0.6);
+	transition: transform 150ms ease, border-color 150ms ease;
+}
+
+.sl-link-card:hover {
+	transform: translateY(-2px);
+	border-color: var(--sl-color-accent);
+}
+
+.sl-markdown-content .sl-anchor-link {
+	margin-inline-start: 0.4rem;
+}
+
+#starlight__sidebar ul ul .group-label .large {
+	font-size: var(--sl-text-sm);
+	font-weight: 400;
+	color: var(--sl-color-gray-2);
+}
+
+@media (min-width: 100rem) {
+	:root {
+		--sl-content-width: 76rem;
+	}
+}

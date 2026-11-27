@@ -1,0 +1,47 @@
+---
+title: Batocera Unofficial Add-Ons
+description: Games, apps, launchers and tools for Batocera Linux, installed from one menu.
+template: splash
+hero:
+  tagline: Games, apps, launchers and tools for Batocera Linux, installed from one menu.
+  image:
+    file: ../../assets/bua-logo.png
+  actions:
+    - text: Install BUA
+      link: /docs/installation/
+      icon: right-arrow
+    - text: Browse add-ons
+      link: /docs/
+      variant: minimal
+    - text: GitHub
+      link: https://github.com/batocera-unofficial-addons/batocera-unofficial-addons
+      icon: github
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from "@astrojs/starlight/components";
+
+## Install
+
+Open a terminal on Batocera (F1 → Applications → xterm, or SSH) and run:
+
+```sh
+curl -L install.batoaddons.app | bash
+```
+
+BUA then appears in **Ports**. See the [installation guide](/docs/installation/) for details.
+
+## What's in it
+
+<CardGrid>
+	<LinkCard title="🎮 Linux games" href="/docs/games/" description="Native Linux games set up to launch from EmulationStation." />
+	<LinkCard title="🪟 Windows freeware" href="/docs/windows/" description="Free Windows games that run through Wine." />
+	<LinkCard title="🧰 Game utilities" href="/docs/game-utilities/" description="Steam, Lutris, Heroic, streaming and more." />
+	<LinkCard title="🖥️ System utilities" href="/docs/system-utilities/" description="Browsers, media apps, desktops and tools." />
+	<LinkCard title="👨‍💻 Dev tools" href="/docs/dev-tools/" description="Docker, CLI tools and tweaks for power users." />
+	<LinkCard title="🐳 Docker apps" href="/docs/docker-apps/" description="Home server platforms, media servers and desktops in containers." />
+</CardGrid>
+
+:::caution
+BUA is unofficial and not affiliated with the Batocera team. Use at your own risk.
+:::

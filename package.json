@@ -1,0 +1,25 @@
+{
+	"name": "batoaddons-site",
+	"description": "Batocera Unofficial Add-Ons website and docs (batoaddons.app).",
+	"private": true,
+	"type": "module",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"dev": "astro dev",
+		"build": "astro build",
+		"preview": "astro build && wrangler dev",
+		"deploy": "wrangler deploy",
+		"astro": "astro"
+	},
+	"dependencies": {
+		"@astrojs/sitemap": "3.6.1",
+		"@astrojs/starlight": "0.37.7",
+		"astro": "5.16.9",
+		"sharp": "^0.34.0"
+	},
+	"devDependencies": {
+		"wrangler": "4.56.0"
+	}
+}

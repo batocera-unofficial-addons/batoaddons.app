@@ -1,0 +1,82 @@
+---
+title: "All add-ons"
+sidebar:
+  order: 5
+---
+
+This repository includes various add-ons to enhance your Batocera experience. Click on an add-on to learn more about its features and installation:
+
+## 🎮 Games
+- [Ambermoon](/docs/games/ambermoon/)
+- [Armagetron](/docs/games/armagetron/)
+- [AssaultCube](/docs/games/assaultcube/)
+- [Clone Hero](/docs/games/clone-hero/)
+- [CS Portable](/docs/games/cs-portable/)
+- [Endless Sky](/docs/games/endless-sky/)
+- [Fightcade](/docs/games/fightcade/)
+- [Freedroid RPG](/docs/games/freedroidrpg/)
+- [Luanti](/docs/games/luanti/)
+- [Minecraft](/docs/games/minecraft/)
+- [OpenRA](/docs/games/openra/)
+- [OpenTTD](/docs/games/openttd/)
+- [StepMania](/docs/games/stepmania/)
+- [Super Mario X](/docs/games/supermariox/)
+- [SuperTux](/docs/games/supertux/)
+- [SuperTuxKart](/docs/games/supertuxkart/)
+- [Warzone 2100](/docs/games/warzone-2100/)
+- [Xonotic](/docs/games/xonotic/)
+- [YARG](/docs/games/yarg/)
+
+## 🪟 Windows Freeware
+- [Maldita Castilla](/docs/windows/malditacastilla/)
+- [Celeste](/docs/windows/celeste/)
+- [Donkey Kong Advanced](/docs/windows/dka/)
+- [Spelunky](/docs/windows/spelunky/)
+- [Zelda 2 PC Remake](/docs/windows/z2/)
+- [Zelda - Dungeons of Infinity](/docs/windows/zdoi/)
+- [Space Quest 3D](/docs/windows/sq3d/)
+- [Super Smash Flash 2](/docs/windows/ssf2/)
+- [TMNT Rescue Palooza](/docs/windows/tmntrp/)
+- [Crash Bandicoot - Back In Time](/docs/windows/cbbit/)
+
+## 🕹️ Game Utilities
+- [Amazon Luna](/docs/game-utilities/amazon-luna/)
+- [Chiaki](/docs/game-utilities/chiaki/)
+- [FreeJ2ME](/docs/game-utilities/freej2me/)
+- [Greenlight](/docs/game-utilities/greenlight/)
+- [Heroic](/docs/game-utilities/heroic/)
+- [Java Runtime](/docs/game-utilities/java-runtime/)
+- [Parsec](/docs/game-utilities/parsec/)
+- [Portmaster](/docs/game-utilities/portmaster/)
+- [ShadPS4](/docs/game-utilities/shadps4/)
+- [Switch](/docs/game-utilities/switch/)
+
+## 🖥️ System Utilities
+- [7Zip](/docs/system-utilities/7zip/)
+- [Arcade Manager](/docs/system-utilities/arcademanager/)
+- [Brave](/docs/system-utilities/brave/)
+- [Chrome](/docs/system-utilities/chrome/)
+- [Crunchyroll](/docs/system-utilities/crunchyroll/)
+- [Custom Wine](/docs/system-utilities/customwine/)
+- [Disney Plus](/docs/system-utilities/disneyplus/)
+- [Firefox](/docs/system-utilities/firefox/)
+- [FreeTube](/docs/system-utilities/freetube/)
+- [GParted](/docs/system-utilities/gparted/)
+- [HBO Max](/docs/system-utilities/hbomax/)
+- [IPTVNator](/docs/system-utilities/iptvnator/)
+- [Mubi](/docs/system-utilities/mubi/)
+- [Moonlight](/docs/game-utilities/moonlight/)
+- [Netflix](/docs/system-utilities/netflix/)
+- [OBS](/docs/system-utilities/obs/)
+- [OpenRGB](/docs/system-utilities/openrgb/)
+- [Plex](/docs/system-utilities/plex/)
+- [Prime Video](/docs/system-utilities/primevideo/)
+- [qBittorrent](/docs/system-utilities/qbittorrent/)
+- [Spotify](/docs/system-utilities/spotify/)
+- [Sunshine](/docs/game-utilities/sunshine/)
+- [Tailscale](/docs/system-utilities/tailscale/)
+- [Tidal](/docs/system-utilities/tidal/)
+- [Twitch](/docs/system-utilities/twitch/)
+- [Vesktop](/docs/system-utilities/vesktop/)
+- [WineManager](/docs/system-utilities/winemanager/)
+- [YouTube](/docs/system-utilities/youtube/)

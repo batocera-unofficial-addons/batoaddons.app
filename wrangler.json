@@ -1,0 +1,12 @@
+{
+	"name": "batoaddons-site",
+	"compatibility_date": "2025-10-08",
+	"assets": {
+		"directory": "./dist",
+		"not_found_handling": "404-page"
+	},
+	"routes": [
+		{ "pattern": "batoaddons.app", "custom_domain": true },
+		{ "pattern": "www.batoaddons.app", "custom_domain": true }
+	]
+}
