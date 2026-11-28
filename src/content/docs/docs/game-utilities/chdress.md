@@ -31,6 +31,4 @@ chdress is maintained outside BUA. BUA runs the developer's own installer from `
 The installer also adds `export PATH="$HOME/bin:$PATH"` to your shell profile if it isn't there.
 
 ## 🗑️ Uninstall
-:::caution
-The uninstall script BUA calls (`chdress.8101987.xyz/install_uninstall.sh`) returns 404 at the time of writing, so **Uninstall** may not work. To remove chdress by hand: run `batocera-services disable chdress_menu_entry`, then delete `/userdata/system/services/chdress_menu_entry`, `/userdata/system/.local/chdress` and the two links in `/userdata/system/bin`.
-:::
+**Uninstall** in BUA runs chdress's own uninstaller. It removes `/userdata/system/.local/chdress`, the two links in `/userdata/system/bin` and the `chdress_menu_entry` service. The chdress entry can stay in the applications menu until you reboot.

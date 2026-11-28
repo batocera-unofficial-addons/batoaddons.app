@@ -31,6 +31,4 @@ ps3i is maintained outside BUA. BUA runs the developer's own installer from `ps3
 The installer also adds `export PATH="$HOME/bin:$PATH"` to your shell profile if it isn't there.
 
 ## 🗑️ Uninstall
-:::caution
-The uninstall script BUA calls (`ps3i.8101987.xyz/install_uninstall.sh`) returns 404 at the time of writing, so **Uninstall** may not work. To remove ps3i by hand: run `batocera-services disable ps3i_menu_entry`, then delete `/userdata/system/services/ps3i_menu_entry`, `/userdata/system/.local/ps3i`, `/userdata/system/bin/ps3i` and `/userdata/system/.local/share/file-manager/actions/install-rpcs3.desktop`.
-:::
+**Uninstall** in BUA stops and removes the `ps3i_menu_entry` service, then deletes `/userdata/system/.local/ps3i`, the `/userdata/system/bin/ps3i` link and the **Install to RPCS3** file manager action. RPCS3 and the PS3 games you installed are kept. (ps3i has no uninstaller of its own, so BUA ships this one.)

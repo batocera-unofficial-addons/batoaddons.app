@@ -32,7 +32,7 @@ RGSX is maintained outside BUA by the RetroGameSets team. BUA runs their own ins
 Reinstalling replaces `/userdata/roms/ports/RGSX` with the latest release.
 
 ## 🗑️ Uninstall
-RGSX has no uninstall script in BUA. To remove it, delete `/userdata/roms/ports/RGSX` and update the game lists.
+**Uninstall** in BUA removes `/userdata/roms/ports/RGSX`, its Ports logo, video and game list entry, and the Windows (Retrobat) files the RGSX installer also unpacks into `/userdata/roms/windows` (`python.zip`, `RGSX Retrobat.bat`, logo, video, firewall script). Your RGSX settings in `/userdata/saves/ports/rgsx` and the games it downloaded are kept. (RGSX has no uninstaller of its own, so BUA ships this one.)
 
 ## 🛠️ Troubleshooting
 If the install fails, read `/userdata/roms/ports/RGSX_INSTALL_LOGS/rgsx_install.log`.

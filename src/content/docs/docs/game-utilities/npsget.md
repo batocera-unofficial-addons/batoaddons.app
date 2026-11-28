@@ -30,4 +30,4 @@ npsget is maintained outside BUA. BUA runs the developer's own installer from `n
 The installer also adds `export PATH="$HOME/bin:$PATH"` to your shell profile if it isn't there.
 
 ## 🗑️ Uninstall
-npsget has no uninstall script in BUA. To remove it by hand: run `batocera-services disable npsget_menu_entry`, then delete `/userdata/system/services/npsget_menu_entry`, `/userdata/system/.local/npsget` and the `npsget*` links in `/userdata/system/bin`.
+**Uninstall** in BUA stops and removes the `npsget_menu_entry` service, then deletes `/userdata/system/.local/npsget` and the `npsget*` links in `/userdata/system/bin`. The games and files npsget downloaded are kept. (npsget has no uninstaller of its own, so BUA ships this one.)

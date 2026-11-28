@@ -30,4 +30,4 @@ iso2zar is maintained outside BUA. BUA runs the developer's own installer from `
 The installer also adds `export PATH="$HOME/bin:$PATH"` to your shell profile if it isn't there.
 
 ## 🗑️ Uninstall
-iso2zar has no uninstall script in BUA. To remove it by hand: run `batocera-services disable iso2zar_menu_entry`, then delete `/userdata/system/services/iso2zar_menu_entry`, `/userdata/system/.local/iso2zar` and `/userdata/system/bin/iso2zar`.
+**Uninstall** in BUA stops and removes the `iso2zar_menu_entry` service, then deletes `/userdata/system/.local/iso2zar` and `/userdata/system/bin/iso2zar`. Files you converted are kept. (iso2zar has no uninstaller of its own, so BUA ships this one.)
