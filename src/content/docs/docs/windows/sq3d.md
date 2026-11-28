@@ -33,6 +33,17 @@ Space Quest 3D is available in the **Windows Freeware** section via **Batocera U
 | Graphical issues | Update Batocera, or try compatibility mode in Wine config. |
 | No sound | Confirm audio output is correctly set in Batocera. |
 
+## 🗑️ Uninstall
+Open **Batocera Unofficial Add-Ons** → **Uninstall** → **Space Quest 3D**. The uninstall script removes:
+- `/userdata/roms/windows/Space_Quest_3d.wsquashfs`
+- `/userdata/roms/windows/Space_Quest_3d.wsquashfs.keys`
+- `/userdata/roms/windows/images/sq3d-logo.jpg`
+- its entry (path `./Space_Quest_3d.wsquashfs`) in `/userdata/roms/windows/gamelist.xml`; other games in the list are left alone
+
+It keeps your saves and Wine settings for the game (`/userdata/saves/windows/` and `/userdata/system/wine-bottles/windows/<wine version>/Space_Quest_3d.wsquashfs.wine`), so they are still there if you install it again. Game lists are refreshed automatically.
+
+Reinstalling replaces the game's existing game list entry instead of adding a duplicate.
+
 ---
 
 *Space Quest 3D is a non-commercial fan project based on the classic Sierra series. All original characters and designs are property of their respective owners.*

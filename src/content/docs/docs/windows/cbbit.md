@@ -33,6 +33,16 @@ Crash Bandicoot – Back In Time is available in the **Windows Freeware** sectio
 | Controller not working | Set input in EmulationStation or use keyboard as fallback. |
 | No sound | Confirm Batocera’s audio output settings are correct. |
 
+## 🗑️ Uninstall
+Open **Batocera Unofficial Add-Ons** → **Uninstall** → **Crash Bandicoot - Back In Time**. The uninstall script removes:
+- `/userdata/roms/windows/CrashBandicoot-BackInTime.wsquashfs`
+- `/userdata/roms/windows/images/crash-logo.jpg`
+- its entry (path `./CrashBandicoot-BackInTime.wsquashfs`) in `/userdata/roms/windows/gamelist.xml`; other games in the list are left alone
+
+It keeps your saves and Wine settings for the game (`/userdata/saves/windows/` and `/userdata/system/wine-bottles/windows/<wine version>/CrashBandicoot-BackInTime.wsquashfs.wine`), so they are still there if you install it again. Game lists are refreshed automatically.
+
+Reinstalling replaces the game's existing game list entry instead of adding a duplicate.
+
 ---
 
 *Crash Bandicoot – Back In Time is a non-commercial fan project. All rights to the Crash Bandicoot IP belong to Activision.*

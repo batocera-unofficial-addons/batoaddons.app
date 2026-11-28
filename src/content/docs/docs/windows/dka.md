@@ -33,6 +33,17 @@ Donkey Kong Advanced is available in the **Windows Freeware** section via **Bato
 | Window too small | Try running in fullscreen via Wine settings. |
 | Missing assets | Reinstall the game via BUA to ensure all files are intact. |
 
+## 🗑️ Uninstall
+Open **Batocera Unofficial Add-Ons** → **Uninstall** → **Donkey Kong Advanced**. The uninstall script removes:
+- `/userdata/roms/windows/DK_Advanced.wtgz`
+- `/userdata/roms/windows/DK_Advanced.wtgz.keys`
+- `/userdata/roms/windows/images/dka-logo.png`
+- its entry (path `./DK_Advanced.wtgz`) in `/userdata/roms/windows/gamelist.xml`; other games in the list are left alone
+
+It keeps your saves and Wine settings for the game (`/userdata/saves/windows/` and `/userdata/system/wine-bottles/windows/<wine version>/DK_Advanced.wtgz.wine`), so they are still there if you install it again. Game lists are refreshed automatically.
+
+Reinstalling replaces the game's existing game list entry instead of adding a duplicate.
+
 ---
 
 *Donkey Kong Advanced is a non-commercial fan remake. All characters and trademarks belong to Nintendo.*

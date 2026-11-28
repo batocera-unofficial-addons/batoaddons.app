@@ -34,6 +34,16 @@ Celeste (PICO-8) is included in the **Windows Freeware** menu and can be accesse
 | Display too small | Run in fullscreen or adjust Batocera display scaling. |
 | No sound | Check audio output settings in Batocera. |
 
+## 🗑️ Uninstall
+Open **Batocera Unofficial Add-Ons** → **Uninstall** → **Celeste**. The uninstall script removes:
+- `/userdata/roms/windows/Celeste.wsquashfs`
+- `/userdata/roms/windows/images/celeste-logo.jpg`
+- its entry (path `./Celeste.wsquashfs`) in `/userdata/roms/windows/gamelist.xml`; other games in the list are left alone
+
+It keeps your saves and Wine settings for the game (`/userdata/saves/windows/` and `/userdata/system/wine-bottles/windows/<wine version>/Celeste.wsquashfs.wine`), so they are still there if you install it again. Game lists are refreshed automatically.
+
+Reinstalling replaces the game's existing game list entry instead of adding a duplicate.
+
 ---
 
 *Note: This is the original PICO-8 version of Celeste, released as freeware. It is distinct from the expanded commercial release available on PC and consoles.*

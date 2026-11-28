@@ -34,6 +34,16 @@ Spelunky is available in the **Windows Freeware** section via **Batocera Unoffic
 | Resolution is too small | Runs in fixed 640x480. Use Batocera's scaling options if needed. |
 | Audio missing | Confirm sound output is set correctly in Batocera settings. |
 
+## 🗑️ Uninstall
+Open **Batocera Unofficial Add-Ons** → **Uninstall** → **Spelunky**. The uninstall script removes:
+- `/userdata/roms/windows/spelunky.wsquashfs`
+- `/userdata/roms/windows/images/spelunky-logo.png`
+- its entry (path `./spelunky.wsquashfs`) in `/userdata/roms/windows/gamelist.xml`; other games in the list are left alone
+
+It keeps your saves and Wine settings for the game (`/userdata/saves/windows/` and `/userdata/system/wine-bottles/windows/<wine version>/spelunky.wsquashfs.wine`), so they are still there if you install it again. Game lists are refreshed automatically.
+
+Reinstalling replaces the game's existing game list entry instead of adding a duplicate.
+
 ---
 
 *This is the original 2008 freeware release of Spelunky by Derek Yu. A commercial HD version is available on other platforms.*

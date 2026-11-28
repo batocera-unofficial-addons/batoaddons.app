@@ -34,6 +34,16 @@ Maldita Castilla is available in the **Windows Freeware** section via **Batocera
 | Visual glitches | Toggle fullscreen or resolution scaling in Batocera. |
 | Sound issues | Verify correct output in Batocera’s audio settings. |
 
+## 🗑️ Uninstall
+Open **Batocera Unofficial Add-Ons** → **Uninstall** → **Maldita Castilla**. The uninstall script removes:
+- `/userdata/roms/windows/maldita_castilla.wsquashfs`
+- `/userdata/roms/windows/images/mc-logo.jpg`
+- its entry (path `./maldita_castilla.wsquashfs`) in `/userdata/roms/windows/gamelist.xml`; other games in the list are left alone
+
+It keeps your saves and Wine settings for the game (`/userdata/saves/windows/` and `/userdata/system/wine-bottles/windows/<wine version>/maldita_castilla.wsquashfs.wine`), so they are still there if you install it again. Game lists are refreshed automatically.
+
+Reinstalling replaces the game's existing game list entry instead of adding a duplicate.
+
 ---
 
 *Maldita Castilla was created by Locomalito and released as freeware. A commercial DX version is also available on Steam and consoles.*

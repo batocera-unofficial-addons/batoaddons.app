@@ -33,6 +33,16 @@ Zelda – Dungeons of Infinity is available in the **Windows Freeware** section 
 | Visual glitches | Try switching to windowed mode or adjusting Wine settings. |
 | Progress not saving | Ensure Batocera has write access to save directory. |
 
+## 🗑️ Uninstall
+Open **Batocera Unofficial Add-Ons** → **Uninstall** → **Zelda - Dungeons of Infinity**. The uninstall script removes:
+- `/userdata/roms/windows/Zelda-DungeonsOfInfinity.wsquashfs`
+- `/userdata/roms/windows/images/zeldadoi-logo.png`
+- its entry (path `./Zelda-DungeonsOfInfinity.wsquashfs`) in `/userdata/roms/windows/gamelist.xml`; other games in the list are left alone
+
+It keeps your saves and Wine settings for the game (`/userdata/saves/windows/` and `/userdata/system/wine-bottles/windows/<wine version>/Zelda-DungeonsOfInfinity.wsquashfs.wine`), so they are still there if you install it again. Game lists are refreshed automatically.
+
+Reinstalling replaces the game's existing game list entry instead of adding a duplicate.
+
 ---
 
 *Zelda – Dungeons of Infinity is a fan game inspired by Nintendo’s The Legend of Zelda series. All rights belong to Nintendo.*

@@ -33,6 +33,16 @@ Super Smash Flash 2 is available in the **Windows Freeware** section via **Batoc
 | Online play not working | Online services may not function in Wine environments. |
 | Input lag | Use wired controllers and disable vsync if needed. |
 
+## 🗑️ Uninstall
+Open **Batocera Unofficial Add-Ons** → **Uninstall** → **Super Smash Flash 2**. The uninstall script removes:
+- `/userdata/roms/windows/SSF2.wsquashfs`
+- `/userdata/roms/windows/images/ssf2-logo.jpg`
+- its entry (path `./SSF2.wsquashfs`) in `/userdata/roms/windows/gamelist.xml`; other games in the list are left alone
+
+It keeps your saves and Wine settings for the game (`/userdata/saves/windows/` and `/userdata/system/wine-bottles/windows/<wine version>/SSF2.wsquashfs.wine`), so they are still there if you install it again. Game lists are refreshed automatically.
+
+Reinstalling replaces the game's existing game list entry instead of adding a duplicate.
+
 ---
 
 *Super Smash Flash 2 is a non-commercial fan project developed by McLeodGaming. It is not affiliated with Nintendo or the original Super Smash Bros. series.*

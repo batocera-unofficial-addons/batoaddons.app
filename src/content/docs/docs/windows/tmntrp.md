@@ -33,6 +33,17 @@ TMNT Rescue Palooza is available in the **Windows Freeware** section via **Batoc
 | Controller issues | Rebind controls in-game or reconfigure in EmulationStation. |
 | Multiplayer not working | Confirm all controllers are properly mapped before launch. |
 
+## 🗑️ Uninstall
+Open **Batocera Unofficial Add-Ons** → **Uninstall** → **TMNT Rescue Palooza**. The uninstall script removes:
+- `/userdata/roms/windows/TMNT_Rescue-Palooza.wsquashfs`
+- `/userdata/roms/windows/TMNT_Rescue-Palooza.wsquashfs.keys`
+- `/userdata/roms/windows/images/tmnt-logo.jpg`
+- its entry (path `./TMNT_Rescue-Palooza.wsquashfs`) in `/userdata/roms/windows/gamelist.xml`; other games in the list are left alone
+
+It keeps your saves and Wine settings for the game (`/userdata/saves/windows/` and `/userdata/system/wine-bottles/windows/<wine version>/TMNT_Rescue-Palooza.wsquashfs.wine`), so they are still there if you install it again. Game lists are refreshed automatically.
+
+Reinstalling replaces the game's existing game list entry instead of adding a duplicate.
+
 ---
 
 *TMNT Rescue Palooza is a free fan project created by Merso X. All TMNT characters are property of Nickelodeon and Mirage Studios.*

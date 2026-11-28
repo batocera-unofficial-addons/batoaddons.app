@@ -1,0 +1,6 @@
+{
+	"name": "batoaddons-wiki-redirect",
+	"main": "./worker.js",
+	"compatibility_date": "2025-10-08",
+	"routes": [{ "pattern": "wiki.batoaddons.app/*", "zone_name": "batoaddons.app" }]
+}
