@@ -12,8 +12,9 @@ export default defineConfig({
 		starlight({
 			title: "BUA Docs",
 			description: "Guides for Batocera Unofficial Add-Ons: installing BUA and every add-on it offers.",
-			logo: { src: "./src/assets/bua-logo.png", alt: "Batocera Unofficial Add-Ons" },
+			logo: { src: "./src/assets/bua-badge.png", alt: "Batocera Unofficial Add-Ons" },
 			favicon: "/favicon.ico",
+			head: [{ tag: "link", attrs: { rel: "apple-touch-icon", href: "/apple-touch-icon.png" } }],
 			social: [
 				{ icon: "github", label: "GitHub", href: "https://github.com/batocera-unofficial-addons/batocera-unofficial-addons" },
 				{ icon: "discord", label: "Discord", href: "https://discord.gg/Uc9BVbDH9e" },

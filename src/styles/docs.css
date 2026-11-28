@@ -192,3 +192,8 @@
 		--sl-content-width: 76rem;
 	}
 }
+
+.bua-hero-logo {
+	width: min(100%, 22rem);
+	height: auto;
+}
